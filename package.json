@@ -1,0 +1,20 @@
+{
+  "name": "scan-block-crash",
+  "version": "2.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "scan": "node scan.js",
+    "authentication": "node authentication.js",
+    "content-discovery": "node content-discovery.js",
+    "editor-classification": "node editor-classification.js",
+    "gutenberg-scan": "node gutenberg-scanner.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Unified WordPress Gutenberg block crash scanner with persistent authentication, content discovery, editor classification, and crash scanning.",
+  "dependencies": {
+    "playwright": "^1.59.0"
+  }
+}

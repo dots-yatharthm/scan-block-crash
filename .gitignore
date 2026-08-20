@@ -1,0 +1,6 @@
+node_modules/
+sessions/*.json
+reports/*.json
+reports/*.log
+reports/*.html
+.DS_Store
